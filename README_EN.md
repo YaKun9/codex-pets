@@ -2,15 +2,13 @@
 
 [简体中文](./README.md) | **English**
 
-A public repository for collecting and sharing Codex pet resources.
+Pick a pet in the catalog, preview its animations, then ask AI to install it in the ChatGPT desktop app on Windows, macOS, or Linux.
 
-The website code is open source under MIT, while pet assets are licensed per directory. See [License and Asset Rights](#license-and-asset-rights) for the exact scope.
-
-> 🌐 **Live catalog:** [Visit the Codex Pets website](https://yakun9.github.io/codex-pets/) to browse pet previews, filter the collection, and copy an AI install prompt.
+[Browse the catalog](https://yakun9.github.io/codex-pets/) · [Install a pet](#usage) · [Submit a pet](#add-a-pet-via-pull-request)
 
 ## Pet Index
 
-The pet index is ordered by the commit time when each pet first entered `main`, ascending (oldest first, newest last). Append new pets to the end of the table; do not regroup or reorder entries by name, series, or ID.
+Pets are listed in the order they joined the collection, with the newest at the bottom.
 
 | Preview | Name | ID | Version | Description | Contributor | Path |
 | :---: | --- | --- | ---: | --- | --- | --- |
@@ -36,121 +34,24 @@ The pet index is ordered by the commit time when each pet first entered `main`, 
 
 ## Usage
 
-### Manual Installation
-
-1. Clone the repository and enter the project directory:
-
-```bash
-git clone https://github.com/YaKun9/codex-pets.git
-cd codex-pets
-```
-
-2. Choose an ID from the pet index and copy the entire pet directory into Codex's `pets` directory. Use `$CODEX_HOME/pets/` when `CODEX_HOME` is set; otherwise use `~/.codex/pets/`.
-
-Windows PowerShell:
-
-```powershell
-$petId = "genshin-impact-keqing"
-$codexHome = if ($env:CODEX_HOME) { $env:CODEX_HOME } else { Join-Path $HOME ".codex" }
-$petsDir = Join-Path $codexHome "pets"
-
-New-Item -ItemType Directory -Force -Path $petsDir | Out-Null
-Copy-Item -Recurse -LiteralPath (Join-Path $PWD $petId) -Destination $petsDir
-```
-
-macOS / Linux:
-
-```bash
-PET_ID="genshin-impact-keqing"
-CODEX_HOME="${CODEX_HOME:-$HOME/.codex}"
-
-mkdir -p "$CODEX_HOME/pets"
-cp -R "./$PET_ID" "$CODEX_HOME/pets/"
-```
-
-3. In the ChatGPT desktop app, open **Settings > Pets**, select **Refresh**, choose the pet, and enter `/pet` to wake it. In Codex CLI, enter `/pets` or `/pet` to open the pet picker.
-
-Custom pets are stored locally and do not automatically sync to ChatGPT Web. See the official [Pets documentation](https://learn.chatgpt.com/docs/pets) for more information.
-
 ### Install with AI
 
-Send the prompt below to an AI that can access your local files and the internet. Replace the pet ID with the entry you want to install:
+1. Choose a pet in the [catalog](https://yakun9.github.io/codex-pets/#catalog) and click **Copy AI install prompt** on its card.
+2. Send the prompt to Codex or another AI with access to your local files and the internet.
+3. Once installed, open **Settings → Pets** in the ChatGPT desktop app, click **Refresh**, select your pet, then enter `/pet` to wake it.
 
-```text
-Install the Codex pet `genshin-impact-keqing` for me:
+### Manual Installation
 
-- Get the pet directory from https://github.com/YaKun9/codex-pets.
-- Determine the current user's CODEX_HOME; if it is not set, use ~/.codex.
-- Copy the entire pet directory into <CODEX_HOME>/pets/. The final directory name must match the id in pet.json.
-- Confirm that pet.json and the spritesheet referenced by spritesheetPath both exist. Do not modify the pet assets.
-- When finished, report the installed path and explain how to select the pet in the desktop app or Codex CLI.
-```
+For a manual install or update, copy the command from the [catalog’s installation guide](https://yakun9.github.io/codex-pets/#install). Windows uses PowerShell; macOS and Linux share the same terminal command. Pets installed this way stay on your device and do not automatically sync to the web app.
 
 ## Directory Structure
 
-Each pet lives in its own directory. The directory name must match the `id` in `pet.json` and use lowercase kebab-case. Franchise characters should preferably use `<series>-<character-or-form>`, such as `genshin-impact-keqing` or `naruto-six-paths`; original characters may use `original-<name>`, such as `original-taotao`.
-
-```text
-codex-pets/
-├── README.md
-├── README_EN.md
-└── <pet-id>/
-    ├── pet.json
-    ├── preview.webp
-    ├── spritesheet.webp
-    └── LICENSE.md
-```
-
-Example `pet.json`:
-
-```json
-{
-  "id": "series-pet",
-  "displayName": "Pet Name",
-  "description": "Pet description",
-  "spriteVersionNumber": 2,
-  "spritesheetPath": "spritesheet.webp"
-}
-```
+Each ID in the index has its own directory. Copy the whole directory to install a pet: `spritesheetPath` in `pet.json` points to its artwork, `preview.webp` is the catalog thumbnail, and `LICENSE.md` explains how you may use the assets.
 
 ## License and Asset Rights
 
-- Website code and repository-level documentation are available under the [MIT License](./LICENSE).
-- `pet.json`, `preview.webp`, `spritesheet.webp`, and other pet-specific assets inside pet directories are excluded from MIT. See [ASSETS_LICENSE.md](./ASSETS_LICENSE.md) for their terms.
-- Every pet directory must include its own `LICENSE.md`, which is the authoritative statement of that asset's licensing scope.
-- Original pet assets whose contributors own the necessary rights and have explicitly authorized their use are licensed according to the directory's `LICENSE.md`. Unless otherwise stated, original assets use CC BY-NC-SA 4.0. The license covers only original elements owned by the contributor and does not include third-party rights.
-- To the extent permitted by applicable law and relevant rights-holder policies, fan assets based on third-party characters may be downloaded, used, copied, modified, and shared for non-commercial purposes under the directory's `LICENSE.md`, including forking the repository, submitting Pull Requests, and installing them in a personal Codex environment. Commercial use, sale, paid distribution, and sublicensing are prohibited. Rights in the underlying characters, names, designs, and trademarks remain with their respective rights holders, and this repository does not claim official authorization or endorsement.
-- New contributors must read and accept the rights and licensing declaration in [CONTRIBUTING.md](./CONTRIBUTING.md) before opening a Pull Request.
+The [MIT License](./LICENSE) covers the website code and repository-level documentation, not pet assets. When downloading, modifying, or sharing an existing pet, follow the `LICENSE.md` in its directory. For new submissions, see the [asset licensing rules and templates](./ASSETS_LICENSE.md).
 
 ## Add a Pet via Pull Request
 
-Before creating a pet, read [CONTRIBUTING.md](./CONTRIBUTING.md) and [ASSETS_LICENSE.md](./ASSETS_LICENSE.md). New original assets are contributed under CC BY-NC-SA 4.0 by default. Third-party character fan works must identify their source, and contributors must have the rights necessary to submit them.
-
-1. Fork this repository and clone your fork.
-2. Create a branch from the latest `main`; the recommended name is `pet/<pet-id>`.
-3. Add the pet directory, `pet.json`, `spritesheet.webp`, `preview.webp`, and `LICENSE.md`. The `preview.webp` file must be a transparent `192×208` WebP that clearly shows the pet. The `LICENSE.md` must match whether the asset is original or based on a third-party character.
-4. Append the pet to the end of the index in both the Chinese and English README files, and reference its `preview.webp` in the preview column. The index is ordered by the commit time when each pet first entered `main`; do not reorder existing entries by name, series, or ID.
-5. Add the pet's names, bilingual descriptions, series, contributor, and theme color to the `pets` list in `script.js` so it appears in the GitHub Pages catalog. Also update `seriesLabels` when introducing a new series.
-6. Commit and push the branch, then open a Pull Request targeting this repository's `main` branch.
-
-```bash
-git clone https://github.com/<your-name>/codex-pets.git
-cd codex-pets
-git switch -c pet/<pet-id>
-
-git add <pet-id> README.md README_EN.md script.js
-git commit -m "Add <pet-name> pet"
-git push -u origin pet/<pet-id>
-```
-
-Before opening a Pull Request, confirm that:
-
-- The pet directory name matches the `id` in `pet.json`.
-- `pet.json` is valid JSON and contains all required fields.
-- `spritesheetPath` points to an existing spritesheet in the pet directory.
-- The pet directory contains a transparent `192×208` `preview.webp` that clearly shows the pet.
-- The pet directory contains a `LICENSE.md` that accurately identifies the creator, source, permitted uses, and third-party rights boundaries.
-- The pet indexes in the Chinese and English README files are both up to date, correctly reference `preview.webp`, and remain ordered by the commit time when each pet first entered `main`; the new entry is last.
-- The catalog entry in `script.js` is up to date and uses an existing or newly added series label.
-- The PR description identifies the character source, asset creator, rights confirmation, and applicable asset license.
-- The commit contains only files related to the current pet.
+Ask Codex to make your pet with `@Pets`, then follow the [submission guide](./CONTRIBUTING.md#submit) to submit its directory and add it to the [catalog and both README indexes](./CONTRIBUTING.md#catalog-entry).

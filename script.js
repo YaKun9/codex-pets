@@ -246,39 +246,39 @@ const pets = [
 
 const translations = {
   zh: {
-    skipToCatalog: "跳到宠物图鉴",
-    navPets: "宠物图鉴",
+    skipToCatalog: "跳到智能伙伴图鉴",
+    navPets: "智能伙伴图鉴",
     navInstall: "安装指南",
     navContribute: "参与贡献",
-    heroEyebrow: "由社区共同维护的 Codex 宠物收藏库",
+    heroEyebrow: "社区共建的智能伙伴图鉴",
     heroTitle: "让每一行代码，<br><span>都有伙伴相伴。</span>",
-    heroDescription: "发现、安装和分享各具特色的动态宠物，为你的 Codex 工作空间增添个性、陪伴与一点小惊喜。",
-    browsePets: "浏览宠物",
+    heroDescription: "从熟悉的游戏角色到原创形象，选一位智能伙伴，陪你一起写代码。",
+    browsePets: "浏览图鉴",
     howToInstall: "如何安装",
     statPets: "位伙伴",
     statWorlds: "个作品世界",
     statCreators: "位贡献者",
     catalogKicker: "PET CATALOG",
-    catalogTitle: "选择你的编码伙伴",
-    catalogDescription: "每一只宠物都由社区成员精心制作，并遵循 Codex Pets v2 资源规范。",
-    searchLabel: "搜索宠物",
+    catalogTitle: "选择你的智能伙伴",
+    catalogDescription: "按作品系列筛选，或直接搜索角色名称。",
+    searchLabel: "搜索智能伙伴",
     searchPlaceholder: "搜索名称或 ID",
-    emptyState: "没有找到匹配的宠物，换个关键词试试吧。",
+    emptyState: "没有找到匹配的智能伙伴，试试其他名称或 ID。",
     installKicker: "QUICK START",
-    installTitle: "优先用 AI，三步安装宠物",
-    stepOneTitle: "选择宠物并复制提示词",
-    stepOneDescription: "在宠物图鉴中选择喜欢的宠物，点击“复制 AI 安装提示词”按钮。",
+    installTitle: "在 Windows、macOS 和 Linux 上安装智能伙伴",
+    stepOneTitle: "复制安装提示词",
+    stepOneDescription: "在图鉴中找到喜欢的智能伙伴，点击“复制 AI 安装提示词”。",
     stepTwoTitle: "交给 AI 安装",
-    stepTwoDescription: "将提示词发送给 Codex 或能够访问本机文件的 AI，让它自动完成安装。",
+    stepTwoDescription: "把提示词发给能访问本机文件和网络的 AI。它会从最新的 main 分支安装你选的智能伙伴。",
     stepThreeTitle: "唤醒伙伴",
-    stepThreeDescription: "刷新 Pets 设置并选中宠物，然后输入 /pet 与它见面。",
+    stepThreeDescription: "在桌面端打开 Settings → Pets → Refresh，选中刚安装的智能伙伴，再输入 /pet。",
     manualInstallKicker: "手动安装（可选）",
     manualInstallTitle: "也可以复制命令手动安装",
-    manualInstallDescription: "下面以刻晴为例。仅在不使用 AI 安装时，将 petId 替换成图鉴中的任意宠物 ID。",
+    manualInstallDescription: "将示例中的刻晴 ID 换成所选智能伙伴的 ID。在存放 codex-pets 的父目录运行整段命令：首次克隆，以后先更新干净的 main，成功后才复制。",
     copyCode: "复制",
     contributeKicker: "BUILD THE COLLECTION",
-    contributeTitle: "让你的创意，成为下一位伙伴。",
-    contributeDescription: "无论是游戏角色、原创形象还是品牌吉祥物，只要符合资源规范，都欢迎通过 Pull Request 加入图鉴。",
+    contributeTitle: "分享你的智能伙伴",
+    contributeDescription: "让 Codex 用 @Pets 做好智能伙伴，再按贡献指南提交 Pull Request。",
     readGuide: "查看贡献指南",
     viewRepository: "浏览 GitHub 仓库",
     footerText: "由社区创造，陪每一位开发者写下有温度的代码。",
@@ -306,25 +306,25 @@ const translations = {
     statCreators: "creators",
     catalogKicker: "PET CATALOG",
     catalogTitle: "Choose your coding companion",
-    catalogDescription: "Every pet is carefully crafted by the community and follows the Codex Pets v2 asset format.",
+    catalogDescription: "Filter by series or search for a character by name.",
     searchLabel: "Search pets",
     searchPlaceholder: "Search by name or ID",
     emptyState: "No matching pets found. Try another search.",
     installKicker: "QUICK START",
-    installTitle: "Install a pet with AI in three steps",
+    installTitle: "Install a pet on Windows, macOS, or Linux",
     stepOneTitle: "Choose a pet and copy the prompt",
     stepOneDescription: "Pick a pet from the catalog and click “Copy AI install prompt.”",
     stepTwoTitle: "Ask AI to install it",
-    stepTwoDescription: "Paste the prompt into Codex or another AI with local file access and let it complete the installation.",
+    stepTwoDescription: "Send the prompt to an AI with local file and network access. It installs the selected pet from the latest main.",
     stepThreeTitle: "Wake your companion",
-    stepThreeDescription: "Refresh Pets, choose your companion, then enter /pet to say hello.",
+    stepThreeDescription: "In the desktop app, open Settings → Pets → Refresh, select your pet, then enter /pet.",
     manualInstallKicker: "OPTIONAL · MANUAL INSTALL",
     manualInstallTitle: "Prefer the command line?",
-    manualInstallDescription: "This Keqing example is an optional alternative to AI installation. Replace petId with any ID from the catalog.",
+    manualInstallDescription: "Replace Keqing’s ID with your pet’s. Run the block from the parent of codex-pets. It clones on first use and updates a clean main checkout before copying on later runs.",
     copyCode: "Copy",
     contributeKicker: "BUILD THE COLLECTION",
     contributeTitle: "Turn your idea into the next companion.",
-    contributeDescription: "Game characters, original creations, and brand mascots are all welcome when they follow the asset guidelines. Add yours with a Pull Request.",
+    contributeDescription: "Ask Codex to create your pet with @Pets, then follow the contribution guide to open a pull request.",
     readGuide: "Read the contribution guide",
     viewRepository: "Explore the GitHub repository",
     footerText: "Created by the community, for developers who like a little company.",
@@ -375,16 +375,18 @@ const licenseTypes = {
 
 const installCommands = {
   windows: `$petId = "genshin-impact-keqing"
-git clone https://github.com/YaKun9/codex-pets.git
-$codexHome = if ($env:CODEX_HOME) { $env:CODEX_HOME } else { Join-Path $HOME ".codex" }
-$petsDir = Join-Path $codexHome "pets"
+$url = "https://github.com/YaKun9/codex-pets.git"
+if (Test-Path "codex-pets/.git") { git -C codex-pets pull --ff-only $url main } else { git clone --branch main $url codex-pets }
+if ($LASTEXITCODE -ne 0) { return }
+$petsDir = Join-Path ($(if ($env:CODEX_HOME) { $env:CODEX_HOME } else { Join-Path $HOME ".codex" })) "pets"
 New-Item -ItemType Directory -Force -Path $petsDir | Out-Null
-Copy-Item -Recurse -LiteralPath (Join-Path $PWD "codex-pets\\$petId") -Destination $petsDir`,
-  unix: `PET_ID="genshin-impact-keqing"
-git clone https://github.com/YaKun9/codex-pets.git
-CODEX_HOME="\${CODEX_HOME:-$HOME/.codex}"
-mkdir -p "$CODEX_HOME/pets"
-cp -R "./codex-pets/$PET_ID" "$CODEX_HOME/pets/"`
+Copy-Item -Recurse -Force "codex-pets/$petId" $petsDir`,
+  unix: `pet_id="genshin-impact-keqing"
+url="https://github.com/YaKun9/codex-pets.git"
+if [ -d codex-pets/.git ]; then git -C codex-pets pull --ff-only "$url" main; else git clone --branch main "$url" codex-pets; fi && \\
+pets_dir="\${CODEX_HOME:-$HOME/.codex}/pets" && \\
+mkdir -p "$pets_dir" && \\
+cp -R "codex-pets/$pet_id" "$pets_dir/"`
 };
 
 const state = {
@@ -449,10 +451,10 @@ function showToast(message) {
 
 function createInstallPrompt(pet) {
   if (state.language === "zh") {
-    return `请帮我安装 Codex 宠物 \`${pet.id}\`：\n\n- 从 ${repositoryUrl} 获取该宠物目录。\n- 确定当前用户的 CODEX_HOME；如果未设置，则使用 ~/.codex。\n- 将整个宠物目录复制到 <CODEX_HOME>/pets/，最终目录名必须与 pet.json 的 id 一致。\n- 确认 pet.json 和 spritesheetPath 指向的精灵图都存在，不要修改宠物资源内容。\n- 完成后告诉我实际安装路径，并说明如何在桌面端或 Codex CLI 中选择它。`;
+    return `请帮我在 ChatGPT 桌面端安装智能伙伴 \`${pet.id}\`：\n\n- 从 ${repositoryUrl} 获取最新 main。首次克隆；复用已有副本时，仅快进更新干净的 main。获取失败或检出与远端 main 不一致时停止，不复制旧资源。\n- 将这个智能伙伴的整个目录复制到 CODEX_HOME 下的 pets 目录；没有设置 CODEX_HOME 时使用 ~/.codex/pets。保留目录原名，不改动素材或其他智能伙伴。\n- 确认安装目录中的 pet.json 和 spritesheetPath 所指文件存在。告诉我实际安装路径，以及如何在 ChatGPT 桌面端选择和唤醒它。`;
   }
 
-  return `Install the Codex pet \`${pet.id}\` for me:\n\n- Get the pet directory from ${repositoryUrl}.\n- Determine the current user's CODEX_HOME; if it is not set, use ~/.codex.\n- Copy the entire pet directory into <CODEX_HOME>/pets/. The final directory name must match the id in pet.json.\n- Confirm that pet.json and the spritesheet referenced by spritesheetPath both exist. Do not modify the pet assets.\n- When finished, report the installed path and explain how to select the pet in the desktop app or Codex CLI.`;
+  return `Install the ChatGPT desktop pet \`${pet.id}\` for me:\n\n- Get the latest main from ${repositoryUrl}. Clone it the first time; reuse only a clean main checkout and fast-forward it. Stop if Git fails or the checkout does not match upstream main; do not copy stale assets.\n- Copy the whole pet directory into the pets directory under CODEX_HOME, or ~/.codex/pets if CODEX_HOME is unset. Keep its directory name and leave the assets and other pets unchanged.\n- Verify that pet.json and the file named by spritesheetPath exist in the installed directory. Report the installed path and how to select and wake the pet in the ChatGPT desktop app.`;
 }
 
 function loadSpriteSheet(petId) {
@@ -703,9 +705,9 @@ function renderPets() {
 
 function renderTranslations() {
   document.documentElement.lang = state.language === "zh" ? "zh-CN" : "en";
-  document.title = state.language === "zh" ? "codex-pets · 给代码找个伙伴" : "codex-pets · Every line deserves company";
+  document.title = state.language === "zh" ? "codex-pets · 智能伙伴图鉴" : "codex-pets · Every line deserves company";
   document.querySelector('meta[name="description"]').content = state.language === "zh"
-    ? "发现、安装和分享 Codex 动态宠物，让每一次编码都有个性伙伴相伴。"
+    ? "发现、安装和分享社区创作的智能伙伴。"
     : "Discover, install, and share animated Codex pets that bring personality to every coding session.";
 
   document.querySelectorAll("[data-i18n]").forEach((element) => {
@@ -717,11 +719,9 @@ function renderTranslations() {
     element.placeholder = getText(element.dataset.i18nPlaceholder);
   });
 
+  filters.setAttribute("aria-label", state.language === "zh" ? "按作品系列筛选智能伙伴" : "Filter pets by series");
   languageLabel.textContent = state.language === "zh" ? "EN" : "中文";
   languageToggle.setAttribute("aria-label", state.language === "zh" ? "Switch to English" : "切换到中文");
-  document.querySelector("#contributeGuide").href = state.language === "zh"
-    ? `${repositoryUrl}#通过-pull-request-添加宠物`
-    : `${repositoryUrl}/blob/main/README_EN.md#add-a-pet-via-pull-request`;
 
   renderFilters();
   renderPets();

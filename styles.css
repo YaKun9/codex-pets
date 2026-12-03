@@ -1177,6 +1177,7 @@ input:focus-visible {
 
 .code-window pre {
   min-height: 250px;
+  max-height: 22rem;
   margin: 0;
   overflow: auto;
   padding: 22px;
